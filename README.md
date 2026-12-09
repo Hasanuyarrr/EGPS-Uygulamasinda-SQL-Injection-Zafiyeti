@@ -139,7 +139,7 @@ Hata ayıklama arayüzü sorununun da bulunduğu kurulumlarda gerekli yetki `PR:
 
 ## Etkilenen Sürümler
 
-**202612041023 ve öncesi**
+**2.13.90.0 ve öncesi**
 
 Ürün, kullanıcı arayüzünde veya sunucu yanıtlarında açık bir sürüm numarası yayımlamamaktadır. Yukarıdaki damga, uygulamanın statik kaynaklarına eklenen önbellek kırma parametresindeki (`?v=`) en güncel .NET zaman damgasının tarihe çevrilmesiyle elde edilmiştir ve test edilen kurulumun yapı tarihini göstermektedir (2026-12-04 10:23 UTC).
 
